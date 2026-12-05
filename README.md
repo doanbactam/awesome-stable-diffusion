@@ -56,6 +56,7 @@
 - [OneTrainer](https://github.com/Nerogar/OneTrainer) - Unified GUI and scripts for training diffusion models including FLUX and SDXL.
 - [LoRA Dataset Studio](https://github.com/perfectgf/lora-dataset-studio) - Self-hosted dataset curation, captioning, LoRA training with ai-toolkit, and checkpoint comparison.
 - [musubi-tuner](https://github.com/kohya-ss/musubi-tuner) - Kohya training scripts specialized for video diffusion models.
+- [lora-finetune-flux-sdxl-on-rented-gpu](https://github.com/cloudgpu-app/lora-finetune-flux-sdxl-on-rented-gpu) - MIT-licensed VRAM preflight estimator, image/caption dataset validator, and reference 24 GB/48 GB TOML configs for FLUX.1 and SDXL LoRA training.
 
 ## Control and conditioning
 
