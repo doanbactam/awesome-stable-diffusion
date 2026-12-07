@@ -39,6 +39,7 @@
 - [ComfyUI_LayerStyle](https://github.com/chflame163/ComfyUI_LayerStyle) - Photoshop-style layer, mask and compositing nodes for ComfyUI.
 - [ComfyUI-Custom-Scripts](https://github.com/pythongosssss/ComfyUI-Custom-Scripts) - Utility and workflow enhancement nodes for ComfyUI.
 - [ComfyUI-Easy-Use](https://github.com/yolain/ComfyUI-Easy-Use) - Efficiency nodes that integrate common utilities for faster ComfyUI workflows.
+- [PROMLABAI](https://promlabai.com/) - Browser image editor with FLUX.2 on a compatible GPU you own and remote job submission from a phone or tablet.
 
 ## Libraries
 
