@@ -85,6 +85,7 @@
 - [mflux](https://github.com/filipstrand/mflux) - Native MLX port of FLUX and related models for Apple Silicon.
 - [Mold](https://github.com/utensils/mold) - CLI-native local AI image/video/3D generation in Rust/Candle with CUDA/Metal and MCP.
 - [ComfyUI-nunchaku](https://github.com/nunchaku-ai/ComfyUI-nunchaku) - ComfyUI nodes for 4-bit SVDQuant inference of FLUX and related models.
+- [willitrun](https://github.com/potionxyz/willitrun) - Calculator that estimates whether FLUX, SDXL, Wan and other diffusion models fit a GPU's VRAM at FP16, FP8 or GGUF, with speed and rental cost.
 
 ## Integrations
 
