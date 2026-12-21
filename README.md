@@ -91,6 +91,7 @@
 - [Krita AI Diffusion](https://github.com/Acly/krita-ai-diffusion) - Generate and inpaint with AI inside Krita.
 - [Dream textures](https://github.com/carson-katri/dream-textures) - Stable Diffusion integration for Blender.
 - [Auto-Photoshop-StableDiffusion-Plugin](https://github.com/AbdullahAlfaraj/Auto-Photoshop-StableDiffusion-Plugin) - Generate images inside Photoshop via A1111 backend.
+- [FLUX MCP](https://github.com/AceDataCloud/FluxMCP) - MCP server for generating and editing images with hosted FLUX models through a metered API.
 
 ## Video and 3D
 
