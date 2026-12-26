@@ -85,6 +85,7 @@
 - [mflux](https://github.com/filipstrand/mflux) - Native MLX port of FLUX and related models for Apple Silicon.
 - [Mold](https://github.com/utensils/mold) - CLI-native local AI image/video/3D generation in Rust/Candle with CUDA/Metal and MCP.
 - [ComfyUI-nunchaku](https://github.com/nunchaku-ai/ComfyUI-nunchaku) - ComfyUI nodes for 4-bit SVDQuant inference of FLUX and related models.
+- [Nightmare Mobile](https://github.com/AbrahamPaulJ/nightmare-mobile) - Android node-graph app for local image, video and music generation on Snapdragon NPUs.
 
 ## Integrations
 
